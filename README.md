@@ -14,4 +14,5 @@ cp -r <skill-name> ~/.claude/skills/
 
 | Skill | Description |
 |-------|-------------|
+| [note-taker](note-taker/) | Create structured notes from templates with persistent config and note-taking mode |
 | [show-code](show-code/) | Open code files in a tmux pane at the relevant line using your preferred editor |
